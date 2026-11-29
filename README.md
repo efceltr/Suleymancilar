@@ -1,2 +1,1 @@
-# SuleymanciSimulatoru
-Süleymancılık Simülatörü
+
